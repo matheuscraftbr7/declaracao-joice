@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+width="800"
+height="1000">
+
+<filter id="noise">
+
+<feTurbulence
+type="fractalNoise"
+baseFrequency="0.8"
+numOctaves="3"/>
+
+<feBlend
+mode="multiply"/>
+
+</filter>
+
+
+<rect
+width="800"
+height="1000"
+fill="#fffaf0"/>
+
+
+<rect
+width="800"
+height="1000"
+filter="url(#noise)"
+opacity="0.08"/>
+
+
+</svg>

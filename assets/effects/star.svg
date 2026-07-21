@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+width="80"
+height="80"
+viewBox="0 0 80 80">
+
+<path
+fill="#FFFFFF"
+d="
+M40 0
+L48 32
+L80 40
+L48 48
+L40 80
+L32 48
+L0 40
+L32 32
+Z"
+/>
+
+</svg>

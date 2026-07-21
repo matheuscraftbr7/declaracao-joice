@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+width="60"
+height="90"
+viewBox="0 0 60 90">
+
+<path
+d="
+M30 5
+C55 25 55 60 30 85
+C5 60 5 25 30 5
+Z"
+fill="#D8B4FE"/>
+
+<path
+d="
+M30 15
+C42 35 42 55 30 70"
+stroke="#FFFFFF"
+stroke-width="3"
+fill="none"
+opacity=".5"/>
+
+</svg>

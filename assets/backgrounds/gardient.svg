@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080">
+
+<defs>
+
+<linearGradient id="purpleSky"
+x1="0%"
+y1="0%"
+x2="0%"
+y2="100%">
+
+<stop offset="0%" stop-color="#2B024E"/>
+
+<stop offset="35%" stop-color="#6F2CFF"/>
+
+<stop offset="70%" stop-color="#B77CFF"/>
+
+<stop offset="100%" stop-color="#F3D9FF"/>
+
+</linearGradient>
+
+</defs>
+
+
+<rect width="1920" height="1080"
+fill="url(#purpleSky)"/>
+
+
+</svg>

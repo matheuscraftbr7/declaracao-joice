@@ -1,0 +1,1443 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(
+        180deg,
+        #f8f1ff,
+        #f0ddff,
+        #e3c6ff,
+        #d2a9ff,
+        #b77cff,
+        #8b4dff
+    );
+
+    color:white;
+
+    overflow-x:hidden;
+
+}
+
+/* ==========================
+LOADER
+========================== */
+
+#loader{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100vh;
+
+    background:#6f2cff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    z-index:99999;
+
+}
+
+#loader h1{
+
+    font-size:70px;
+
+    font-family:'Great Vibes',cursive;
+
+}
+
+#loader p{
+
+    margin-top:20px;
+
+    letter-spacing:2px;
+
+}
+
+/* ==========================
+HEADER
+========================== */
+
+header{
+
+    position:fixed;
+
+    width:100%;
+
+    top:0;
+
+    z-index:999;
+
+    backdrop-filter:blur(18px);
+
+    background:rgba(255,255,255,.10);
+
+}
+
+nav{
+
+    width:90%;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    height:80px;
+
+}
+
+nav h2{
+
+    font-family:'Great Vibes';
+
+    font-size:40px;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:35px;
+
+}
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.4s;
+
+}
+
+nav a:hover{
+
+    color:#ffe5ff;
+
+}
+
+/* ==========================
+HERO
+========================== */
+
+.hero{
+
+    width:100%;
+
+    height:100vh;
+
+    background:url("imagens/capa.jpg") center center;
+
+    background-size:cover;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(60,0,90,.55);
+
+}
+
+.conteudo{
+
+    position:relative;
+
+    z-index:2;
+
+    text-align:center;
+
+    width:900px;
+
+}
+
+.conteudo h1{
+
+    font-size:70px;
+
+    font-family:'Great Vibes';
+
+}
+
+.conteudo h2{
+
+    margin-top:15px;
+
+    font-size:55px;
+
+}
+
+.conteudo p{
+
+    margin-top:30px;
+
+    font-size:22px;
+
+    line-height:40px;
+
+}
+
+button{
+
+    margin-top:40px;
+
+    border:none;
+
+    padding:18px 45px;
+
+    border-radius:60px;
+
+    background:#ffffff;
+
+    color:#6f2cff;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+button:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 0 30px #fff;
+
+}
+
+/* ==========================
+SEÇÕES
+========================== */
+
+section{
+
+    padding:120px 8%;
+
+}
+
+.container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+section h2{
+
+    font-size:55px;
+
+    text-align:center;
+
+    font-family:'Great Vibes';
+
+    margin-bottom:25px;
+
+}
+
+.linha{
+
+    width:150px;
+
+    height:4px;
+
+    background:white;
+
+    margin:25px auto 70px;
+
+    border-radius:30px;
+
+}
+
+/* ==========================
+CARDS
+========================== */
+
+.card{
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    padding:35px;
+
+    margin-bottom:35px;
+
+    border-radius:25px;
+
+    transition:.5s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card h3{
+
+    font-size:30px;
+
+    margin-bottom:20px;
+
+}
+
+.card p{
+
+    line-height:35px;
+
+    font-size:20px;
+
+}
+
+/* ==========================
+CONTADOR
+========================== */
+
+.contador-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:35px;
+
+    flex-wrap:wrap;
+
+}
+
+.tempo{
+
+    width:180px;
+
+    height:180px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(20px);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.tempo span{
+
+    font-size:55px;
+
+    font-weight:bold;
+
+}
+
+.tempo small{
+
+    margin-top:10px;
+
+    font-size:20px;
+
+}
+/*==========================================
+CARTA
+==========================================*/
+
+#carta{
+
+    min-height:100vh;
+
+}
+
+.carta{
+
+    background:#fffdf9;
+
+    color:#444;
+
+    padding:60px;
+
+    border-radius:25px;
+
+    max-width:900px;
+
+    margin:auto;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.25);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.carta::before{
+
+    content:"💜";
+
+    position:absolute;
+
+    top:20px;
+
+    right:25px;
+
+    font-size:40px;
+
+}
+
+.carta p{
+
+    font-size:22px;
+
+    line-height:45px;
+
+    text-align:justify;
+
+    white-space:pre-line;
+
+}
+
+/*==========================================
+GALERIA
+==========================================*/
+
+.galeria{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+    margin-top:60px;
+
+}
+
+.galeria img{
+
+    width:100%;
+
+    height:350px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    transition:.5s;
+
+    cursor:pointer;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+
+}
+
+.galeria img:hover{
+
+    transform:scale(1.06);
+
+    box-shadow:0 20px 40px rgba(255,255,255,.35);
+
+}
+
+/*==========================================
+FINAL
+==========================================*/
+
+#final{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    background:linear-gradient(
+        180deg,
+        #5b1ba9,
+        #2b024e,
+        #120020
+    );
+
+}
+
+#final h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:75px;
+
+    max-width:900px;
+
+    line-height:100px;
+
+}
+
+#surpresa{
+
+    margin-top:60px;
+
+    background:white;
+
+    color:#6f2cff;
+
+    font-size:24px;
+
+}
+
+/*==========================================
+RODAPÉ
+==========================================*/
+
+footer{
+
+    text-align:center;
+
+    padding:40px;
+
+    background:#1b022d;
+
+}
+
+footer p{
+
+    opacity:.8;
+
+}
+
+/*==========================================
+SCROLL
+==========================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#b67cff;
+
+    border-radius:50px;
+
+}
+
+/*==========================================
+RESPONSIVO
+==========================================*/
+
+@media(max-width:900px){
+
+nav{
+
+    flex-direction:column;
+
+    height:auto;
+
+    padding:20px;
+
+}
+
+nav ul{
+
+    margin-top:20px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+.conteudo{
+
+    width:90%;
+
+}
+
+.conteudo h1{
+
+    font-size:45px;
+
+}
+
+.conteudo h2{
+
+    font-size:35px;
+
+}
+
+.conteudo p{
+
+    font-size:18px;
+
+    line-height:32px;
+
+}
+
+section h2{
+
+    font-size:42px;
+
+}
+
+.carta{
+
+    padding:35px;
+
+}
+
+.carta p{
+
+    font-size:18px;
+
+    line-height:35px;
+
+}
+
+#final h1{
+
+    font-size:50px;
+
+    line-height:70px;
+
+}
+
+.galeria img{
+
+    height:260px;
+
+}
+
+.tempo{
+
+    width:140px;
+
+    height:140px;
+
+}
+
+.tempo span{
+
+    font-size:40px;
+
+}
+
+}
+/* =====================================
+   ASSETS E EFEITOS VISUAIS
+===================================== */
+
+
+/* FUNDO COM GRADIENTE ROXO */
+
+body{
+
+    background:
+
+    linear-gradient(
+        180deg,
+        rgba(43,2,78,0.85),
+        rgba(111,44,255,0.75),
+        rgba(243,217,255,0.65)
+    ),
+
+    url("assets/backgrounds/gradient.svg");
+
+    background-size:cover;
+
+    background-attachment:fixed;
+
+}
+
+
+
+/* =====================================
+   SETA DE DESCER
+===================================== */
+
+.arrow-down{
+
+    position:absolute;
+
+    bottom:40px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:70px;
+
+    animation:flutuar 2s infinite ease-in-out;
+
+}
+
+
+@keyframes flutuar{
+
+    0%{
+
+        transform:
+        translateX(-50%)
+        translateY(0);
+
+    }
+
+
+    50%{
+
+        transform:
+        translateX(-50%)
+        translateY(20px);
+
+    }
+
+
+    100%{
+
+        transform:
+        translateX(-50%)
+        translateY(0);
+
+    }
+
+}
+
+
+
+/* =====================================
+   BRILHOS FLUTUANDO
+===================================== */
+
+
+.sparkle{
+
+    position:fixed;
+
+    width:50px;
+
+    height:50px;
+
+    background:url(
+    "assets/effects/sparkle.svg"
+    );
+
+    background-size:contain;
+
+    pointer-events:none;
+
+    animation:
+    brilho 3s infinite;
+
+}
+
+
+
+@keyframes brilho{
+
+
+    0%{
+
+        opacity:0;
+
+        transform:scale(.5);
+
+    }
+
+
+    50%{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+
+    100%{
+
+        opacity:0;
+
+        transform:scale(.5);
+
+    }
+
+}
+
+
+
+/* =====================================
+   PÉTALAS DE LAVANDA
+===================================== */
+
+
+.petal{
+
+    position:fixed;
+
+    top:-100px;
+
+    width:60px;
+
+    height:90px;
+
+    background-image:url(
+    "assets/effects/petal.svg"
+    );
+
+    background-size:contain;
+
+    background-repeat:no-repeat;
+
+    pointer-events:none;
+
+    animation:
+    cair 12s linear infinite;
+
+}
+
+
+
+@keyframes cair{
+
+
+    0%{
+
+        transform:
+        translateY(-100px)
+        rotate(0deg);
+
+        opacity:0;
+
+    }
+
+
+    10%{
+
+        opacity:1;
+
+    }
+
+
+    100%{
+
+        transform:
+        translateY(120vh)
+        rotate(360deg);
+
+        opacity:0;
+
+    }
+
+}
+
+
+
+/* =====================================
+   ESTRELAS DO FINAL
+===================================== */
+
+
+.star{
+
+    position:absolute;
+
+    width:50px;
+
+    height:50px;
+
+    background-image:url(
+    "assets/effects/star.svg"
+    );
+
+    background-size:contain;
+
+    animation:
+    piscar 3s infinite;
+
+}
+
+
+
+@keyframes piscar{
+
+
+    0%{
+
+        opacity:.2;
+
+    }
+
+
+    50%{
+
+        opacity:1;
+
+    }
+
+
+    100%{
+
+        opacity:.2;
+
+    }
+
+}
+
+
+
+/* =====================================
+   EFEITO NA CARTA
+===================================== */
+
+
+.carta{
+
+    background-image:
+    url(
+    "assets/backgrounds/paper-texture.svg"
+    );
+
+    background-size:cover;
+
+    border:1px solid rgba(181,123,255,.4);
+
+}
+
+
+
+.carta:hover{
+
+    transform:
+
+    translateY(-10px);
+
+    box-shadow:
+
+    0 30px 70px
+
+    rgba(181,123,255,.5);
+
+}
+
+
+
+/* =====================================
+   BOTÃO DE MÚSICA
+===================================== */
+
+
+.music-button{
+
+    position:fixed;
+
+    right:30px;
+
+    bottom:30px;
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    box-shadow:
+
+    0 0 30px rgba(255,255,255,.5);
+
+}
+
+
+
+.music-button img{
+
+    width:35px;
+
+}
+/* =====================================
+   LINHA DO TEMPO
+===================================== */
+
+.timeline{
+
+    position:relative;
+
+    max-width:900px;
+
+    margin:80px auto;
+
+}
+
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    top:0;
+
+    width:4px;
+
+    height:100%;
+
+    background:rgba(255,255,255,.6);
+
+    transform:translateX(-50%);
+
+}
+
+
+.timeline-item{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    margin-bottom:60px;
+
+    position:relative;
+
+}
+
+
+.timeline-item:nth-child(even){
+
+    flex-direction:row-reverse;
+
+}
+
+
+.timeline-item span{
+
+    width:80px;
+
+    height:80px;
+
+    border-radius:50%;
+
+    background:white;
+
+    color:#8b4dff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:35px;
+
+    z-index:2;
+
+    box-shadow:
+
+    0 0 30px rgba(255,255,255,.5);
+
+}
+
+
+.timeline-item div{
+
+    width:40%;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(15px);
+
+}
+
+
+.timeline-item h3{
+
+    font-size:28px;
+
+    margin-bottom:15px;
+
+}
+
+
+.timeline-item p{
+
+    line-height:30px;
+
+}
+
+
+
+/* =====================================
+   ÁLBUM DE FOTOS
+===================================== */
+
+
+.foto{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:25px;
+
+}
+
+
+.foto img{
+
+    display:block;
+
+    transition:.6s;
+
+}
+
+
+.foto p{
+
+    position:absolute;
+
+    bottom:0;
+
+    width:100%;
+
+    padding:20px;
+
+    text-align:center;
+
+    background:
+
+    linear-gradient(
+        transparent,
+        rgba(0,0,0,.7)
+    );
+
+    transform:translateY(100%);
+
+    transition:.5s;
+
+    font-size:20px;
+
+}
+
+
+.foto:hover img{
+
+    transform:scale(1.1);
+
+}
+
+
+.foto:hover p{
+
+    transform:translateY(0);
+
+}
+
+
+
+/* =====================================
+   ÁREA DA MÚSICA
+===================================== */
+
+
+#musica{
+
+    text-align:center;
+
+}
+
+
+.music-card{
+
+    max-width:600px;
+
+    margin:50px auto;
+
+    padding:50px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:30px;
+
+    box-shadow:
+
+    0 20px 50px rgba(0,0,0,.2);
+
+}
+
+
+.music-card p{
+
+    font-size:22px;
+
+    line-height:35px;
+
+}
+
+
+
+#playMusic{
+
+    background:#fff;
+
+    color:#7c3aed;
+
+}
+
+
+
+/* =====================================
+   EFEITO DE VIDRO GERAL
+===================================== */
+
+
+.glass{
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(20px);
+
+    border:
+
+    1px solid rgba(255,255,255,.2);
+
+    border-radius:30px;
+
+}
+
+
+
+/* =====================================
+   RESPONSIVO
+===================================== */
+
+
+@media(max-width:800px){
+
+
+.timeline::before{
+
+    left:40px;
+
+}
+
+
+.timeline-item,
+.timeline-item:nth-child(even){
+
+    flex-direction:row;
+
+    justify-content:flex-start;
+
+    gap:25px;
+
+}
+
+
+.timeline-item div{
+
+    width:75%;
+
+}
+
+
+.timeline-item span{
+
+    width:60px;
+
+    height:60px;
+
+    font-size:25px;
+
+}
+
+
+}
+/* =====================================
+   VISUALIZADOR DE FOTO
+===================================== */
+
+
+.visualizador{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.85);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:999999;
+
+}
+
+
+.visualizador img{
+
+    max-width:90%;
+
+    max-height:90%;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 0 50px rgba(255,255,255,.4);
+
+}
+
+
+.visualizador span{
+
+    position:absolute;
+
+    top:30px;
+
+    right:40px;
+
+    color:white;
+
+    font-size:50px;
+
+    cursor:pointer;
+
+}
+
+
+
+/* Linha do tempo aparecendo */
+
+.timeline-item{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:1s;
+
+}
+
+
+.timeline-item.mostrar{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+section{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+
+.card,
+.timeline-item div,
+.music-card{
+
+    background:
+
+    rgba(60,20,100,0.35);
+
+    border:
+
+    1px solid rgba(255,255,255,.25);
+
+}
+.card h3,
+.card p,
+.timeline-item h3,
+.timeline-item p{
+
+    color:white;
+
+    text-shadow:
+    0 2px 10px rgba(0,0,0,.5);
+
+}
+.card h3,
+.card p,
+.timeline-item h3,
+.timeline-item p{
+
+    color:white;
+
+    text-shadow:
+    0 2px 10px rgba(0,0,0,.5);
+
+}
